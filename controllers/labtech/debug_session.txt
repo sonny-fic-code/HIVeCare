@@ -1,0 +1,60 @@
+Session data after Step 2: Array
+(
+    [full_name] => Nadeesha Perera
+    [lab_license_number] => SLMC/LT/45821
+    [license_authority] => Sri Lanka Medical Council
+    [department] => Hematology
+    [years_experience] => 6
+    [workplace] => National Hospital of Sri Lanka (STD Clinic) Colombo
+    [email] => nadeesha.perera@gmail.com
+    [contact_number] => 0771234567
+    [username] => nadeesha_p
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Tharushi Wickramasinghe
+    [lab_license_number] => SLMC/LT/59302
+    [license_authority] => Sri Lanka Medical Council
+    [department] => Clinical Chemistry
+    [years_experience] => 7
+    [workplace] => Infectious Disease Hospital (IDH) Colombo
+    [email] => tharushi.w@gmail.com
+    [contact_number] => 0753456789
+    [username] => tharushi_w
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Isuru Jayasinghe
+    [lab_license_number] => MOH/LAB/78125
+    [license_authority] => Ministry of Health Sri Lanka
+    [department] => HIV/STI Testing
+    [years_experience] => 5
+    [workplace] => Teaching Hospital Ragama (STD Clinic) Gampaha
+    [email] => isuru.j@gmail.com
+    [contact_number] => 0764567890
+    [username] => isuru_j
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Ishara Gunawardena
+    [lab_license_number] => SLMC/LT/45822
+    [license_authority] => Sri Lanka Medical Council
+    [department] => Hematology
+    [years_experience] => 11
+    [workplace] => National Hospital of Sri Lanka (STD Clinic)
+    [email] => ishara.guna@gmail.com
+    [contact_number] => 0777890123
+    [username] => ishara_lt
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+

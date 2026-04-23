@@ -1,0 +1,450 @@
+Session data after Step 2: Array
+(
+    [full_name] => Fernado Gamage
+    [medical_license_number] => SLMC/MP/2345
+    [license_authority] => Medicine Faculty
+    [specialty] => Surgery
+    [years_experience] => 5
+    [workplace] => Asiri Hospital
+    [email] => kumarage@gmail.com
+    [contact_number] => 0123456789
+    [username] => drayesha
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Ayesha Perera
+    [medical_license_number] => SLMC/MP/45678
+    [license_authority] => Medicine Faculty
+    [specialty] => Surgery
+    [years_experience] => 5
+    [workplace] => Asiri Hospital
+    [email] => son@gmail.com
+    [contact_number] => 07771829356
+    [username] => drrema
+    [password] => asdasd123
+    [confirm_password] => asdasd123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Fernado DE Gamage
+    [medical_license_number] => SLMC/MP/45678255
+    [license_authority] => Medicine Faculty
+    [specialty] => Psychiatry
+    [years_experience] => 6
+    [workplace] => Asiri Hospital
+    [email] => kumaragede@gmail.com
+    [contact_number] => 0771245783
+    [username] => drmhon
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Samanthi Wijesekara
+    [medical_license_number] => SLMC-2014-59328
+    [license_authority] => Sri Lanka Medical Council (SLMC)
+    [specialty] => Dermatology
+    [years_experience] => 5
+    [workplace] => Central STD Clinic, Colombo
+    [email] => samanthi.wijesekara@stdclinic.lk
+    [contact_number] => 0773458821
+    [username] => dr.swijesekara
+    [password] => Test@1234
+    [confirm_password] => Test@1234
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Amantha Perera
+    [medical_license_number] => SLMC/MP/456564
+    [license_authority] => Sri Lanka Medical Council (SLMC)
+    [specialty] => Psychiatry
+    [years_experience] => 6
+    [workplace] => Asiri Hospital
+    [email] => amantha@gmail.com
+    [contact_number] => 0771245276
+    [username] => dramantha
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Ayeesha Perera
+    [medical_license_number] => SLMC-ID-1001
+    [license_authority] => Sri Lanka Medical Council (SLMC)
+    [specialty] => General Practice
+    [years_experience] => 12
+    [workplace] => National Hospital Colombo
+    [email] => ayeesha@gmail.com
+    [contact_number] => 0771000001
+    [username] => drayeesha
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Chamara Wickramasinghe
+    [medical_license_number] => SLMC-ID-1006
+    [license_authority] => Sri Lanka Medical Council (SLMC)
+    [specialty] => Internal Medicine
+    [years_experience] => 14
+    [workplace] => National Hospital Colombo
+    [email] => chamara@gmail.com
+    [contact_number] => 0771000005
+    [username] => drchamara
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Nethmi Jayawardena
+    [medical_license_number] => SLMC-ID-1041
+    [license_authority] => Sri Lanka Medical Council
+    [specialty] => Pediatrics
+    [years_experience] => 9
+    [workplace] => Teaching Hospital Kandy
+    [email] => nethmi@gmail.com
+    [contact_number] => 771000040
+    [username] => drnethmi
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Kavindi Weerakoon
+    [medical_license_number] => SLMC-ID-1005
+    [license_authority] => Sri Lanka Medical Council
+    [specialty] => Infectious Disease
+    [years_experience] => 12
+    [workplace] => National Hospital of Sri Lanka (STD Clinic)
+    [email] => kavindi@gmail.com
+    [contact_number] => 771000005
+    [username] => drkavindi
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Kavindi Weerakoon
+    [medical_license_number] => SLMC-ID-1005
+    [license_authority] => Sri Lanka Medical Council
+    [specialty] => Infectious Disease
+    [years_experience] => 12
+    [workplace] => National Hospital of Sri Lanka (STD Clinic)
+    [email] => kavindi@gmail.com
+    [contact_number] => 771000005
+    [username] => drkavindi
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Kavindi Weerakoon
+    [medical_license_number] => SLMC-ID-1005
+    [license_authority] => Sri Lanka Medical Council
+    [specialty] => Infectious Disease
+    [years_experience] => 12
+    [workplace] => National Hospital of Sri Lanka (STD Clinic)
+    [email] => kavindi@gmail.com
+    [contact_number] => 771000005
+    [username] => drkavindi
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Kavindi Weerakoon
+    [medical_license_number] => SLMC-ID-1005
+    [license_authority] => Sri Lanka Medical Council
+    [specialty] => Infectious Disease
+    [years_experience] => 12
+    [workplace] => National Hospital of Sri Lanka (STD Clinic)
+    [email] => kavindi@gmail.com
+    [contact_number] => 771000005
+    [username] => drkavindi
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Kavindi Weerakoon
+    [medical_license_number] => SLMC-ID-1005
+    [license_authority] => Sri Lanka Medical Council
+    [specialty] => Infectious Disease
+    [years_experience] => 12
+    [workplace] => National Hospital of Sri Lanka (STD Clinic)
+    [email] => kavindi@gmail.com
+    [contact_number] => 771000005
+    [username] => drkavindi
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Kavindi Weerakoon
+    [medical_license_number] => SLMC-ID-1005
+    [license_authority] => Sri Lanka Medical Council
+    [specialty] => Infectious Disease
+    [years_experience] => 12
+    [workplace] => National Hospital of Sri Lanka (STD Clinic)
+    [email] => kavindi@gmail.com
+    [contact_number] => 771000005
+    [username] => drkavindi
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Kavindi Weerakoon
+    [medical_license_number] => SLMC-ID-1005
+    [license_authority] => Sri Lanka Medical Council
+    [specialty] => Infectious Disease
+    [years_experience] => 12
+    [workplace] => National Hospital of Sri Lanka (STD Clinic)
+    [email] => kavindi@gmail.com
+    [contact_number] => 771000005
+    [username] => drkavindi
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Ruwan Silva
+    [medical_license_number] => SLMC-ID-1004
+    [license_authority] => Sri Lanka Medical Council
+    [specialty] => Infectious Disease
+    [years_experience] => 14
+    [workplace] => Infectious Disease Hospital (IDH)
+    [email] => ruwan@gmail.com
+    [contact_number] => 771000004
+    [username] => drruwan
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Tharindu Abeykoon
+    [medical_license_number] => SLMC-ID-1009
+    [license_authority] => Sri Lanka Medical Council
+    [specialty] => Internal Medicine
+    [years_experience] => 8
+    [workplace] => Teaching Hospital Ragama (STD Clinic)
+    [email] => tharindu@gmail.com
+    [contact_number] => 771000008
+    [username] => drtharindu
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Malini De Silva
+    [medical_license_number] => SLMC-ID-1010
+    [license_authority] => Sri Lanka Medical Council
+    [specialty] => Internal Medicine
+    [years_experience] => 9
+    [workplace] => District General Hospital Negombo (STD Clinic)
+    [email] => malini@gmail.com
+    [contact_number] => 771000009
+    [username] => drmalini
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Pavithra Silva
+    [medical_license_number] => SLMC-ID-1014
+    [license_authority] => Sri Lanka Medical Council
+    [specialty] => Sexual Health
+    [years_experience] => 7
+    [workplace] => Teaching Hospital Kandy (STD Clinic)
+    [email] => pavithra@gmail.com
+    [contact_number] => 771000013
+    [username] => drpavithra
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Rukshan Wijesinghe
+    [medical_license_number] => SLMC-ID-1015
+    [license_authority] => Sri Lanka Medical Council
+    [specialty] => Sexual Health
+    [years_experience] => 6
+    [workplace] => Teaching Hospital Karapitiya (STD Clinic)
+    [email] => rukshan@gmail.com
+    [contact_number] => 771000014
+    [username] => drrukshan
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Suresh Raman
+    [medical_license_number] => SLMC-ID-1019
+    [license_authority] => Sri Lanka Medical Council
+    [specialty] => Immunology
+    [years_experience] => 7
+    [workplace] => Teaching Hospital Jaffna (STD Clinic)
+    [email] => suresh@gmail.com
+    [contact_number] => 771000018
+    [username] => drsuresh
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Ruwan Jayasena
+    [medical_license_number] => SLMC-ID-1045
+    [license_authority] => Sri Lanka Medical Council
+    [specialty] => Sexual Health
+    [years_experience] => 21
+    [workplace] => National STD/AIDS Control Programme
+    [email] => ruwan@gmail.com
+    [contact_number] => 771000044
+    [username] => drruwan
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Ruwan Jayasena
+    [medical_license_number] => SLMC-ID-1045
+    [license_authority] => Sri Lanka Medical Council
+    [specialty] => Sexual Health
+    [years_experience] => 23
+    [workplace] => National STD/AIDS Control Programme
+    [email] => ruwan@gmail.com
+    [contact_number] => 771000044
+    [username] => drruwan
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Nethmi Jayawardena
+    [medical_license_number] => SLMC-ID-1041
+    [license_authority] => Sri Lanka Medical Council
+    [specialty] => Neurology
+    [years_experience] => 23
+    [workplace] => National STD/AIDS Control Programme
+    [email] => nethmi@gmail.com
+    [contact_number] => 771000040
+    [username] => drnethmi
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Dilshan Perera
+    [medical_license_number] => SLMC-ID-1042
+    [license_authority] => Sri Lanka Medical Council
+    [specialty] => Immunology
+    [years_experience] => 22
+    [workplace] => National STD/AIDS Control Programme
+    [email] => nethmi@gmail.com
+    [contact_number] => 771000040
+    [username] => drnethmi
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Hasini Fernando
+    [medical_license_number] => SLMC-ID-1043
+    [license_authority] => Sri Lanka Medical Council
+    [specialty] => Sexual Health
+    [years_experience] => 19
+    [workplace] => National STD/AIDS Control Programme
+    [email] => hasini@gmail.com
+    [contact_number] => 771000042
+    [username] => drhasini
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Hasini Fernando
+    [medical_license_number] => SLMC-ID-1043
+    [license_authority] => Sri Lanka Medical Council
+    [specialty] => Immunology
+    [years_experience] => 23
+    [workplace] => National STD/AIDS Control Programme
+    [email] => hasini@gmail.com
+    [contact_number] => 771000042
+    [username] => drhasini
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Hasini Fernando
+    [medical_license_number] => SLMC-ID-1043
+    [license_authority] => Sri Lanka Medical Council
+    [specialty] => Hepatology
+    [years_experience] => 22
+    [workplace] => National STD/AIDS Control Programme
+    [email] => hasini@gmail.com
+    [contact_number] => 771000042
+    [username] => drhasini
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Hasini Fernando
+    [medical_license_number] => SLMC-ID-1043
+    [license_authority] => Sri Lanka Medical Council
+    [specialty] => Sexual Health
+    [years_experience] => 23
+    [workplace] => National STD/AIDS Control Programme
+    [email] => hasini@gmail.com
+    [contact_number] => 771000042
+    [username] => drhasini
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Hasini Fernando
+    [medical_license_number] => SLMC-ID-1043
+    [license_authority] => Sri Lanka Medical Council
+    [specialty] => Hepatology
+    [years_experience] => 23
+    [workplace] => National STD/AIDS Control Programme
+    [email] => hasini@gmail.com
+    [contact_number] => 771000042
+    [username] => drhasini
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+

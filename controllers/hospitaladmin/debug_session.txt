@@ -1,0 +1,33 @@
+Session data after Step 2: Array
+(
+    [full_name] => Monali Punchihewa
+    [employee_id] => 122563266
+    [designation_role] => Hospital Admin
+    [years_experience] => 3
+    [affiliated_hospital] => Asiri Hospoital
+    [hospital_department] => Medical Services
+    [email_address] => monali@gmail.com
+    [contact_number] => 07771359356
+    [hospital_address] => 31/3, Mal Road, Colombo 8
+    [official_hospital_email] => asirihospital@gmail.com
+    [username] => monalime
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dilshan Abeysekara
+    [employee_id] => EMP-HA-001
+    [designation_role] => Hospital Administrator
+    [years_experience] => 12
+    [affiliated_hospital] => National Hospital of Sri Lanka (STD Clinic)
+    [email_address] => dilshan.abey@gmail.com
+    [contact_number] => 0771234567
+    [hospital_address] => Regent Street, Colombo 10, Sri Lanka
+    [official_hospital_email] => dilshan.abey@nhsl.lk
+    [username] => dilshan_ha
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+

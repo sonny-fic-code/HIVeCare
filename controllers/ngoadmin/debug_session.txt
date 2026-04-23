@@ -1,0 +1,30 @@
+Session data after Step 2: Array
+(
+    [full_name] => Ms. Dilani Fernando
+    [employee_id] => FPA001
+    [designation] => Programme Coordinator
+    [years_experience] => 8
+    [ngo_name] => Family Planning Association of Sri Lanka
+    [email] => dilani.fernando@fpasl.lk
+    [contact_number] => 0723456789
+    [office_address] => No. 37/27, Bullers Lane, Colombo 07
+    [username] => dilani_fpa
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Chamara Silva
+    [employee_id] => EMP-HA-010
+    [designation] => Administrator
+    [years_experience] => 12
+    [ngo_name] => National STD/AIDS Control Programme
+    [email] => chamara.silva@gmail.com
+    [contact_number] => 0780123456
+    [office_address] => Colombo–Negombo Road, Ragama, Sri Lanka
+    [username] => chamara_ha
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+

@@ -1,0 +1,23 @@
+CREATE TABLE IF NOT EXISTS `counsellor_notes` (
+  `note_id` int(11) NOT NULL AUTO_INCREMENT,
+  `counsellor_id` int(11) NOT NULL,
+  `patient_id` int(11) NOT NULL,
+  `appointment_id` int(11) DEFAULT NULL,
+  `appointment_date` date NOT NULL,
+  `appointment_time` time NOT NULL,
+  `chief_complaint` text,
+  `symptoms_observations` text,
+  `test_results` text,
+  `diagnosis` text,
+  `prescription` text,
+  `follow_up_plan` text,
+  `created_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  `updated_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  PRIMARY KEY (`note_id`),
+  KEY `counsellor_id` (`counsellor_id`),
+  KEY `patient_id` (`patient_id`),
+  KEY `appointment_id` (`appointment_id`),
+  CONSTRAINT `counsellor_notes_ibfk_1` FOREIGN KEY (`counsellor_id`) REFERENCES `counsellors` (`counsellor_id`),
+  CONSTRAINT `counsellor_notes_ibfk_2` FOREIGN KEY (`patient_id`) REFERENCES `patients` (`patient_id`),
+  CONSTRAINT `counsellor_notes_ibfk_3` FOREIGN KEY (`appointment_id`) REFERENCES `patient_counselling_sessions` (`session_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

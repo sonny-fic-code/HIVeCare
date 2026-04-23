@@ -1,0 +1,255 @@
+Session data after Step 2: Array
+(
+    [full_name] => Kavindu Perera
+    [counsellor_registration_number] => 563685653mty
+    [certification_authority] => 53365852
+    [specialization] => Psychological Therapy
+    [years_experience] => 5
+    [workplace] => Asiri Hospital
+    [email] => kumarage@gmail.com
+    [contact_number] => 0771245783
+    [username] => drayeshaio
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Fernado Gamage
+    [counsellor_registration_number] => 563685hhgjv
+    [certification_authority] => Department of Mental Health
+    [specialization] => Psychological Therapy
+    [years_experience] => 5
+    [workplace] => Asiri Hospital
+    [email] => kumarvbhage@gmail.com
+    [contact_number] => 07771829356
+    [username] => drayeugih
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Sarah Johnson
+    [counsellor_registration_number] => REG-HIV-001
+    [certification_authority] => National Health Board
+    [specialization] => HIV/AIDS Counselling
+    [years_experience] => 8
+    [workplace] => National Hospital Colombo
+    [email] => sarah.j@clinic.com
+    [contact_number] => 771000010
+    [username] => sjohnson88
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Michael Chen
+    [counsellor_registration_number] => REG-HIV-002
+    [certification_authority] => Global Health Alliance
+    [specialization] => HIV/AIDS Counselling
+    [years_experience] => 12
+    [workplace] => Teaching Hospital Kandy
+    [email] => m.chen@reachout.org
+    [contact_number] => 771000011
+    [username] => mchen_hiv
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Elena Rodriguez
+    [counsellor_registration_number] => REG-MH-445
+    [certification_authority] => Psych Board of America
+    [specialization] => Mental Health Counselling
+    [years_experience] => 5
+    [workplace] => Karapitiya Hospital
+    [email] => elena.rod@mindset.com
+    [contact_number] => 771000012
+    [username] => erodriguez
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => David Smith
+    [counsellor_registration_number] => REG-MH-990
+    [certification_authority] => State Mental Health Dept
+    [specialization] => Mental Health Counselling
+    [years_experience] => 15
+    [workplace] => Jaffna Teaching Hospital
+    [email] => dsmith@riverside.com
+    [contact_number] => 771000013
+    [username] => dsmith_pro
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Aisha Khan
+    [counsellor_registration_number] => REG-ES-212
+    [certification_authority] => Empathy Institute
+    [specialization] => Emotional Support
+    [years_experience] => 3
+    [workplace] => Colombo South Hospital
+    [email] => akhan@support.org
+    [contact_number] => 771000014
+    [username] => akhan_support
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => James Wilson
+    [counsellor_registration_number] => REG-ES-213
+    [certification_authority] => National Care Assoc
+    [specialization] => Emotional Support
+    [years_experience] => 7
+    [workplace] => National Hospital Colombo
+    [email] => j.wilson@youthcare.com
+    [contact_number] => 771000015
+    [username] => jwilson_care
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Linda Blair
+    [counsellor_registration_number] => REG-PT-771
+    [certification_authority] => Board of Psychologists
+    [specialization] => Psychological Therapy
+    [years_experience] => 20
+    [workplace] => Teaching Hospital Kandy
+    [email] => lblair@metrohealth.com
+    [contact_number] => 771000016
+    [username] => dr_blair77
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Marcus Thorne
+    [counsellor_registration_number] => REG-PT-772
+    [certification_authority] => Clinical Psych Assoc
+    [specialization] => Psychological Therapy
+    [years_experience] => 9
+    [workplace] => Karapitiya Hospital
+    [email] => m.thorne@therapy.com
+    [contact_number] => 771000017
+    [username] => mthorne_pt
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Sam Taylor
+    [counsellor_registration_number] => REG-CI-101
+    [certification_authority] => Emergency Response Org
+    [specialization] => Crisis Intervention
+    [years_experience] => 6
+    [workplace] => Jaffna Teaching Hospital
+    [email] => staylor@emergency.org
+    [contact_number] => 771000018
+    [username] => staylor_crisis
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Olivia Grant
+    [counsellor_registration_number] => REG-CI-102
+    [certification_authority] => Crisis Care Network
+    [specialization] => Crisis Intervention
+    [years_experience] => 4
+    [workplace] => Colombo South Hospital
+    [email] => o.grant@helpline.com
+    [contact_number] => 771000019
+    [username] => ogrant_help
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Chamara Silva
+    [counsellor_registration_number] => C-SL-00126
+    [certification_authority] => Sri Lanka Psychological Association
+    [specialization] => HIV/AIDS Counselling
+    [years_experience] => 8
+    [workplace] => National Hospital of Sri Lanka (STD Clinic)
+    [email] => chamara.silva@gmail.com
+    [contact_number] => 0712345678
+    [username] => chamara_s
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dilini Fernando
+    [counsellor_registration_number] => C-SL-00127
+    [certification_authority] => Sri Lanka Psychological Association
+    [specialization] => HIV/AIDS Counselling
+    [years_experience] => 9
+    [workplace] => Colombo South Teaching Hospital (Kalubowila STD Clinic)
+    [email] => dilini.fernando@gmail.com
+    [contact_number] => 0724567890
+    [username] => dilini_f
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Tharindu Jayasinghe
+    [counsellor_registration_number] => C-SL-00128
+    [certification_authority] => Sri Lanka Psychological Association
+    [specialization] => Mental Health Counselling
+    [years_experience] => 13
+    [workplace] => Infectious Disease Hospital (IDH)
+    [email] => tharindu.j@gmail.com
+    [contact_number] => 0765678901
+    [username] => tharindu_j
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Anusha Wickramasinghe
+    [counsellor_registration_number] => C-SL-00129
+    [certification_authority] => Sri Lanka Psychological Association
+    [specialization] => Mental Health Counselling
+    [years_experience] => 9
+    [workplace] => District General Hospital Negombo (STD Clinic)
+    [email] => anusha.w@gmail.com
+    [contact_number] => 0756789012
+    [username] => anusha_w
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+
+Session data after Step 2: Array
+(
+    [full_name] => Dr. Ruwan Jayasena
+    [counsellor_registration_number] => SLMC-ID-1045
+    [certification_authority] => Sri Lanka Psychological Association
+    [specialization] => Mental Health Counselling
+    [years_experience] => 23
+    [workplace] => National STD/AIDS Control Programme
+    [email] => ruwan@gmail.com
+    [contact_number] => 771000044
+    [username] => drruwan
+    [password] => asdasd123123
+    [confirm_password] => asdasd123123
+)
+

@@ -1,0 +1,674 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600&display=swap');
+
+/* Layout */
+.auth-wrapper {
+    padding-top: 64px;
+}
+
+.auth-bg {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(135deg, #fde2e2, #fff5f5);
+    padding: 24px;
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 420px;
+}
+
+.auth-container-register {
+    width: 100%;
+    max-width: 800px;
+}
+
+/* Header */
+.auth-header {
+    text-align: center;
+    margin-top: 32px;
+    margin-bottom: 24px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 420px;
+}
+
+.logo-box {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 16px;
+    border-radius: 16px;
+    background-color: #c41819;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-img {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+    filter: brightness(1.1);
+}
+
+/* Headings */
+.welcome-back {
+    font-family: 'Poppins', sans-serif;
+    font-size: 36px;
+    font-weight: 600;
+    color: #d52424;
+}
+
+.signin-sub {
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    color: #4b5563;
+    margin-top: 4px;
+}
+
+/* Form */
+.auth-form {
+    background: #ffffff;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    margin: 0 auto;
+}
+
+/* Doctor Registration Form - Slightly Different */
+body[class*="doctor"] .auth-form,
+.auth-form.doctor-form {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    padding: 36px;
+}
+
+/* Form Sections for Doctor Registration */
+.form-section {
+    margin-bottom: 28px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.form-section:last-child {
+    border-bottom: none;
+    margin-bottom: 24px;
+}
+
+.section-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #d52424;
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #d52424;
+    display: inline-block;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-label {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    margin-bottom: 6px;
+    display: block;
+    color: #374151;
+}
+
+/* Inputs */
+.auth-input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+}
+
+.auth-input:focus {
+    outline: none;
+    border-color: #d52424;
+}
+
+/* Password */
+.password-wrapper {
+    position: relative;
+}
+
+.password-input {
+    padding-right: 44px;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #9ca3af;
+}
+
+/* Links */
+.forgot-wrapper {
+    text-align: right;
+    margin-top: 6px;
+}
+
+.forgot-link,
+.register-link {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: #d52424;
+    text-decoration: none;
+}
+
+/* Sign in button */
+.signin-btn {
+    width: 100%;
+    padding: 14px;
+    background: #d52424;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.signin-btn:hover {
+    background: #b91c1c;
+    box-shadow: 0 12px 25px rgba(213, 36, 36, 0.35);
+    transform: translateY(-2px);
+}
+
+/* Divider "or continue with" */
+.divider-wrapper { position: relative; padding: 8px 0; text-align: center; margin: 16px 0; }
+.divider-line { position: absolute; top: 50%; left: 0; width: 100%; height: 1px; background-color: #e5e7eb; transform: translateY(-50%); }
+.divider-text { position: relative; font-family: 'Inter', sans-serif; font-size: 14px; color: #6b7280; background: #fff; padding: 0 8px; }
+
+
+/* Google button - default */
+.google-btn {
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    background-color: white;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 14px 20px;
+    transition: all 0.25s ease;
+}
+
+/* Hover: only shadow */
+.google-btn:hover {
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12); /* subtle shadow */
+}
+
+/* Google icon size */
+.google-icon {
+    width: 18px;
+    height: 18px;
+}
+
+/* Google text */
+.google-text {
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: #374151;
+    transition: color 0.25s;
+}
+
+/* Register */
+.register-wrapper {
+    margin-top: 16px;
+    text-align: center;
+}
+
+.register-wrapper p {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: #4b5563;
+}
+
+/* Cards Grid Layout */
+.cards-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.cards-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.cards-row.centered {
+    display: flex;
+    justify-content: center;
+}
+
+.cards-row.centered .auth-card {
+    max-width: 400px;
+    width: 100%;
+}
+
+/* Card Styling */
+.auth-card {
+    width: 100%;
+    padding: 1.25rem; /* 20px */
+    background: #ffffff;
+    border: 2px solid #e5e7eb;
+    border-radius: 1rem; /* 16px */
+    transition: all 0.3s ease;
+    text-align: left;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.auth-card:hover {
+    border-color: #c41819; /* brand red */
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    transform: translateY(-2px);
+}
+
+/* Card inner elements */
+.auth-card .flex {
+    display: flex;
+    align-items: center;
+    gap: 1rem; /* 16px */
+}
+
+.auth-card .w-12 {
+    width: 3rem; /* 48px */
+    height: 3rem; /* 48px */
+    background-color: #c41819; /* brand red */
+    border-radius: 0.75rem; /* 12px */
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease;
+}
+
+.auth-card .w-12:hover {
+    transform: scale(1.1);
+}
+
+.auth-card .text-white {
+    color: white;
+}
+
+.auth-card .text-gray-900 {
+    color: #111827;
+}
+
+.auth-card .text-gray-600 {
+    color: #4b5563;
+}
+
+.auth-card .text-red-500 {
+    color: #c41819; /* brand red */
+}
+
+/* Arrow container - always visible on hover */
+.auth-card .arrow-container {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    flex-shrink: 0;
+}
+
+.auth-card:hover .arrow-container {
+    opacity: 1;
+}
+
+/* Card text styling */
+.auth-card h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.25rem; /* 20px */
+    font-weight: 600; /* semi-bold */
+    margin-bottom: 0.25rem; /* 4px */
+    color: #111827;
+}
+
+.auth-card p {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.875rem; /* 14px */
+    font-weight: 400; /* regular */
+    margin: 0;
+    color: #4b5563;
+}
+
+/* Arrow icon */
+.auth-card .arrow-icon {
+    width: 1.25rem; /* 20px */
+    height: 1.25rem; /* 20px */
+    color: #c41819; /* brand red */
+}
+
+/* Sign in link section */
+.signin-link-section {
+    text-align: center;
+    padding-top: 1rem; /* 16px */
+    margin-top: 1.5rem; /* 24px */
+}
+
+.signin-link-section p {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.75rem; /* 12px */
+    color: #4b5563;
+}
+
+.signin-link-section a {
+    color: #c41819; /* brand red */
+    font-weight: 600; /* semi-bold */
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.signin-link-section a:hover {
+    color: #d52424; /* slightly lighter red */
+    text-decoration: none;
+}
+
+@media (min-width: 640px) {
+    .signin-link-section {
+        padding-top: 1.5rem; /* 24px */
+    }
+
+    .signin-link-section p {
+        font-size: 0.875rem; /* 14px */
+    }
+}
+
+/* Back button styles */
+.back-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    background-color: #fde2e2;
+    color: #4b5563;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    text-decoration: none;
+    margin-bottom: 16px;
+}
+
+.back-button:hover {
+    background-color: #fce8e8;
+    color: #374151;
+    transform: translateY(-1px);
+}
+
+.back-button svg {
+    width: 20px;
+    height: 20px;
+    color: #4b5563;
+    transition: color 0.25s ease;
+}
+
+.back-button:hover svg {
+    color: #374151;
+}
+
+/* Back button container */
+.back-button-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 24px;
+    margin-top: 24px;
+}
+
+/* Back button container for auth header */
+.auth-header .back-button-container {
+    justify-content: center;
+    margin-bottom: -20px;
+    margin-top: 0;
+    margin-left: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .cards-row {
+        grid-template-columns: 1fr;
+    }
+
+    .cards-row.centered {
+        justify-content: center;
+    }
+}
+
+/* Terms and Conditions Page Styles */
+.terms-container {
+    width: 100%;
+    max-width: 800px;
+}
+
+.terms-header {
+    text-align: center;
+    margin-top: 32px;
+    margin-bottom: 24px;
+}
+
+.terms-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: #d52424;
+    margin-bottom: 16px;
+}
+
+.terms-content {
+    background: #ffffff;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    margin-bottom: 24px;
+}
+
+.terms-section {
+    margin-bottom: 24px;
+}
+
+.terms-section-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #d52424;
+    margin-bottom: 12px;
+}
+
+.terms-section-content {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: #4b5563;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+/* Terms Cards Grid */
+.terms-cards-grid {
+    display: flex;
+        flex-direction: column;
+        gap: 16px;
+        margin-top: 16px;
+}
+
+.terms-card {
+    padding: 16px;
+    background: #ffffff;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+.terms-card:hover {
+    border-color: #d52424;
+    box-shadow: 0 8px 16px rgba(213, 36, 36, 0.15);
+}
+
+.terms-card-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.terms-card-check {
+    width: 24px;
+    height: 24px;
+    border: 2px solid #d52424;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: all 0.3s ease;
+    position: relative;
+    margin-top: 4px;
+}
+
+.terms-card:hover .terms-card-check {
+    background-color: #d52424;
+    border-color: #d52424;
+}
+
+.terms-card-check::before {
+    content: "✓";
+    color: #d52424;
+    font-weight: bold;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.terms-card:hover .terms-card-check::before {
+    color: white;
+}
+
+.terms-card-text {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: #4b5563;
+    line-height: 1.6;
+    flex: 1;
+}
+
+/* Checkbox Agreement */
+.terms-checkbox-container {
+    margin-top: 24px;
+    margin-bottom: 24px;
+}
+
+.terms-checkbox-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 16px;
+}
+
+.terms-checkbox-input {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #d52424;
+    border-radius: 6px;
+    margin-right: 12px;
+    margin-top: 4px;
+    cursor: pointer;
+    flex-shrink: 0;
+    appearance: none;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.terms-checkbox-input:checked {
+    background-color: #d52424;
+    border-color: #d52424;
+}
+
+.terms-checkbox-input:checked::after {
+    content: "✓";
+    color: white;
+    font-weight: bold;
+    font-size: 12px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.terms-checkbox-label {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: #4b5563;
+    line-height: 1.6;
+    cursor: pointer;
+}
+
+/* Proceed Button */
+.proceed-btn {
+    width: 100%;
+    padding: 14px;
+    background: #d52424;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.proceed-btn:hover {
+    background: #b91c1c;
+    box-shadow: 0 12px 25px rgba(213, 36, 36, 0.35);
+    transform: translateY(-2px);
+}
+
+.proceed-btn:disabled {
+    background: #e5e7eb;
+    color: #9ca3af;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.proceed-btn:disabled:hover {
+    box-shadow: none;
+}
+
+.arrow-right {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+}
+
+/* Responsive terms cards */
+@media (max-width: 768px) {
+    .terms-cards-grid {
+        grid-template-columns: 1fr;
+    }
+}

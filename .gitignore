@@ -1,0 +1,8 @@
+vendor/
+uploads/
+*.zip
+*.log
+.env
+cookies.txt
+.claude/
+nul
